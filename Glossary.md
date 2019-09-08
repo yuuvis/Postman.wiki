@@ -12,7 +12,7 @@
 	<li>
         <div><b>Compound document</b></div>
         <div>Compound documents are combinations of the binary coding of several individual documents, which can be translated back into the individual documents by means of the intervals (ranges) in which the binary content of individual documents can be found. Compound documents consist of content and index data, just like any other document (object) in the system.</br>
-		<!-- >> <a href="https://yuuvis.io/how-to/import/compound" target="_blank">"How to ... | Compound Documents ..."</a> --!>
+		<!-- >> <a href="https://yuuvis.io/how-to/import/compound" target="_blank">"How to ... | Compound Documents ..."</a> -->
 		</div>
     </li>
     </br>
