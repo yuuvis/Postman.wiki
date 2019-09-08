@@ -1,5 +1,5 @@
 <h1>Glossary ...</h1>
-<!--<p><font size="6">[<a href='#C'>C</a>]  [<a href='#D'>D</a>]  [<a href='#E'>E</a>]  [<a href='#H'>H</a>]  [<a href='#I'>I</a>]  [<a href='#M'>M</a>]  [<a href='#R'>R</a>]  [<a href='#S'>S</a>]  [<a href='#T'>T</a>]</font></p> --!>
+<p><font size="6">[<a href='#C'>C</a>]  [<a href='#D'>D</a>]  [<a href='#E'>E</a>]  [<a href='#H'>H</a>]  [<a href='#I'>I</a>]  [<a href='#M'>M</a>]  [<a href='#R'>R</a>]  [<a href='#S'>S</a>]  [<a href='#T'>T</a>]</font></p>
 <hr>
 <h2 id="C">C</h2>
 <ul>
